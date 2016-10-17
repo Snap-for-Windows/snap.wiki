@@ -1,0 +1,3 @@
+- [Plugin wishlist](https://github.com/intelsdi-x/snap/blob/master/docs/PLUGIN_CATALOG.md#wishlist)
+- [Open Windows support issue](https://github.com/intelsdi-x/snap/issues/671)
+- [Open Perfmon issue](https://github.com/intelsdi-x/snap/issues/1175)
