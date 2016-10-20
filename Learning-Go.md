@@ -17,6 +17,7 @@ These packages add proper syntax highlighting, autocompletion, and autoformattin
 
 ## Useful Links
 - [Homepage](https://golang.org/)
+- [Setting Up Go](http://www.zhubert.com/blog/2014/02/11/setting-up-go/)
 - [How to Write Go Code](https://golang.org/doc/code.html)
 - [Go Best Practices](http://peter.bourgon.org/go-best-practices-2016/)
 - [Go by Example](https://gobyexample.com/)
