@@ -8,7 +8,7 @@ Go is a very opinionated language which makes it super nice for OCD programmers.
 Lastly, Go's compiler (which is fast, efficient, and capable of easy cross-compilation) refuses to compile code that isn't production-ready. Do you have a variable declared that isn't used? Too bad, Go won't compile. It feels annoying at first, but I've learned to love it because it makes final code extremely robust and stable.
 
 ## Tips
-Whatever text editor you use, be sure to find and install a [Go helper package](https://github.com/jessemillar/knowledge-base/wiki/Go#helper-packages).
+Whatever text editor you use, be sure to find and install a [Go helper package](https://github.com/Snap-for-Windows/snap/wiki/Learning-Go#helper-packages).
 
 ## Helper Packages
 Vim has [fatih/vim-go](https://github.com/fatih/vim-go) and Atom has [go-plus](https://atom.io/packages/go-plus).
