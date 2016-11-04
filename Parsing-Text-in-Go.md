@@ -1,0 +1,1 @@
+[This repository](https://github.com/byuoitav/telnet-microservice) parses text from telnet commands and turns it into something useful. We can maybe pillage some of it.
