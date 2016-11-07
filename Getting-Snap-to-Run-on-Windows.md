@@ -1,6 +1,9 @@
 ## Initial Setup
 (For a video explanation of the Go folder structure, visit: https://www.youtube.com/watch?v=XCsL89YtqCs) 
 
+1. [Install Go](https://golang.org/doc/install) as documented on the official Go installation page.
+1. [Install git](https://git-scm.com/download/win)
+
 1. Create a Go Workspace. Basically, create a folder where all your Go projects will be. This can be anywhere on the computer and have any name. Create an environment variable on your machine called GOPATH, and make its value the path to your Go Workspace. For example, mine is: C:\Users\mathe\GoWorkspace.
 2. Inside the "Workspace" folder, create \bin and \src directories. The \bin folder is where the compiled executables will be stored, and the \src folder is where the source code will go.
 3. Download the snap code from the Github repo and place it inside of the \src folder. The "snap" folder it comes in serves as the project 'namespace', or the uniquely named folder inside the \src folder. 
