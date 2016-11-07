@@ -12,7 +12,7 @@
 1. `cd \cmd\snapctl`
 1. `go get`
 1. `go install`
-1. It is a good idea to add the path to the \bin folder to the system's %PATH% environment variable so that the executables can be run from anywhere in the command prompt.
+1. [Edit the Windows `Path`](http://www.howtogeek.com/118594/how-to-edit-your-system-path-for-easy-command-line-access/) to include Go's `\bin` folder so Go executables can be run from anywhere in the command prompt
 
 ## Next Steps
 Run snap as instructed at https://github.com/intelsdi-x/snap#author-a-plugin. You'll have to build and install the test plugins in the same way as described above in order to run them, but the process is the same. 
