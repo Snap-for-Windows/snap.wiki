@@ -1,7 +1,7 @@
 ## Setup
 > Eventually, there will be a simpler method of installation involving precompiled Windows binaries (and potentially a `.msi`), but the manual steps that work for now are listed below.
 
-1. [Install Go](https://golang.org/doc/install) as documented on the official Go installation page.
+1. [Install Go](https://golang.org/doc/install) as documented on the official Go installation page
 1. [Install git](https://git-scm.com/download/win)
 1. Run `go get -d github.com/intelsdi-x/snap`
 1. `cd $GOPATH/src/github.com/intelsdi-x/snap`
