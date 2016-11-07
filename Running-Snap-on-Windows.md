@@ -15,6 +15,6 @@
 1. [Edit the Windows `Path`](http://www.howtogeek.com/118594/how-to-edit-your-system-path-for-easy-command-line-access/) to include Go's `\bin` folder so Go executables can be run from anywhere in the command prompt
 
 ## Next Steps
-Run snap as instructed at https://github.com/intelsdi-x/snap#author-a-plugin. You'll have to build and install the test plugins in the same way as described above in order to run them, but the process is the same. 
+Run Snap as instructed [here](https://github.com/intelsdi-x/snap#author-a-plugin). Build and install the test plugins as described.
 
-Note: Using this method produces executables called "snap" and "snapctl". The "snap" executable is really "snapd".
+> Using this method produces executables called `snap` and `snapctl`. The `snap` executable is really `snapd`.
