@@ -1,6 +1,4 @@
 ## Initial Setup
-(Watch [this video](https://www.youtube.com/watch?v=XCsL89YtqCs) for an explanation of Go's folder structure.) 
-
 1. [Install Go](https://golang.org/doc/install) as documented on the official Go installation page.
 1. [Install git](https://git-scm.com/download/win)
 1. Run `go get -d github.com/intelsdi-x/snap`
