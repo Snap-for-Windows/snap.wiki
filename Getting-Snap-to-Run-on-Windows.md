@@ -1,5 +1,5 @@
 ## Initial Setup
-(For a video explanation of the Go folder structure, visit: https://www.youtube.com/watch?v=XCsL89YtqCs) 
+(Watch [this video](https://www.youtube.com/watch?v=XCsL89YtqCs) for an explanation of Go's folder structure.) 
 
 1. [Install Go](https://golang.org/doc/install) as documented on the official Go installation page.
 1. [Install git](https://git-scm.com/download/win)
