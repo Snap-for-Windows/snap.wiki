@@ -22,3 +22,4 @@ These packages add proper syntax highlighting, autocompletion, and autoformattin
 - [Go Best Practices](http://peter.bourgon.org/go-best-practices-2016/)
 - [Go by Example](https://gobyexample.com/)
 - [Effective Go](https://golang.org/doc/effective_go.html)
+- [Go Folder Structure](https://www.youtube.com/watch?v=XCsL89YtqCs)
