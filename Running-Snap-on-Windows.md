@@ -1,5 +1,5 @@
 ## Setup
-> Eventually, there will be a simpler method of installation involving precompiled Windows binaries (and potentially a `.msi`), but the manual steps that work for now are listed below.
+> Eventually, there will be a simpler method of installation for production deployment involving precompiled Windows binaries (and potentially a `.msi`), but the manual steps that work for now are listed below. The steps below manually simulate what the current Snap [`Makefile`](https://github.com/intelsdi-x/snap/blob/master/Makefile) does on Unix machines.
 
 1. [Install Go](https://golang.org/doc/install) as documented on the official Go installation page
 1. [Install git](https://git-scm.com/download/win)
