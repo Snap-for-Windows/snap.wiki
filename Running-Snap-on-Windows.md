@@ -11,7 +11,6 @@
 1. `go install`
     - This will build the executable and place it inside Go's `\bin` folder.
 1. `cd \cmd\snapctl`
-1. `go get`
 1. `go install`
 
 ## Testing
