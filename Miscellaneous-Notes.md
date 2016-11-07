@@ -1,3 +1,3 @@
-- There is a [cool tool](https://github.com/intelsdi-x/snap-pluginsync) that automatically creates a bunch of common files that need to exist in plugin repos and opens a PR for you.
+- [There is an official Snap tool](https://github.com/intelsdi-x/snap-pluginsync) that automatically creates a bunch of common files (including but not limited to `.travis.yml`) that need to exist in plugin repos and can open a pull request for you.
 - One important thing that I neglected to clarify is that part of your task will be to create the scripts and tooling to make building Snap on Windows easy. This shouldn’t be too hard, but right now it does not exist. You can take a look at [this issue](https://github.com/intelsdi-x/snap/issues/671) for more details
 - I would recommend taking a look at the code mentioned in [this comment](https://github.com/intelsdi-x/snap/issues/671#issuecomment-241749071) on GitHub. You may be able to reuse or take inspiration from that code.
