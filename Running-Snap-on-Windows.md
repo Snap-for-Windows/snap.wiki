@@ -7,7 +7,7 @@
     - The path you choose will contain any Go source code, binaries, and packages involved in your development
 1. [Edit the Windows `Path`](http://www.howtogeek.com/118594/how-to-edit-your-system-path-for-easy-command-line-access/) to include Go's `\bin` folder (contained within the path chosen above) so Go executables can be run from anywhere in the command prompt
 1. Run `go get -d github.com/intelsdi-x/snap`
-1. `cd %GOPATH%/src/github.com/intelsdi-x/snap`
+1. `cd %GOPATH%\src\github.com\intelsdi-x\snap`
 1. `go get snap`
     - This will download all the dependencies needed to build Snap. It may take some time.
 1. `go install`
