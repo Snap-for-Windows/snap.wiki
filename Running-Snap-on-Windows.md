@@ -14,6 +14,14 @@
 1. `go install`
 1. [Edit the Windows `Path`](http://www.howtogeek.com/118594/how-to-edit-your-system-path-for-easy-command-line-access/) to include Go's `\bin` folder so Go executables can be run from anywhere in the command prompt
 
+## Testing
+Upon completion of the above commands, if you desire to test that your Go install is fully functional, run the following commands:
+
+1. `go get github.com/golang/example/hello`
+1. `hello`
+
+If you see `Hello, Go examples!`, your installation is working.
+
 ## Next Steps
 Run Snap as instructed [here](https://github.com/intelsdi-x/snap#author-a-plugin). Build and install the test plugins as described.
 
