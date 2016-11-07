@@ -11,7 +11,7 @@
 1. `go get snap`
     - This will download all the dependencies needed to build Snap. It may take some time.
 1. `go install`
-    - This will build the executable and place it inside the Go's `bin` folder.
+    - This will build the executable and place it inside Go's `\bin` folder.
 1. `cd \cmd\snapctl`
 1. `go get`
 1. `go install`
