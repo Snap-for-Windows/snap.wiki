@@ -26,6 +26,13 @@ Upon completion of the above commands, if you desire to test that your Go instal
 If you see `Hello, Go examples!`, your installation is working.
 
 ## Next Steps
-Run Snap as instructed [here](https://github.com/intelsdi-x/snap#running-snap) (under the "If you installed snap from binary" section). Build and install the test plugins as described.
+Run Snap as instructed [here](https://github.com/intelsdi-x/snap#running-snap) (under the "If you installed snap from binary" section) by running the following commands:
+
+```
+mkdir logs
+snap --plugin-trust 0 --log-level 1 -o logs
+```
+
+Build and install the test plugins as described.
 
 > Using this method produces executables called `snap` and `snapctl`. The `snap` executable is really `snapd`.
