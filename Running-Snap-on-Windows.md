@@ -34,5 +34,3 @@ snap --plugin-trust 0 --log-level 1 -o logs
 ```
 
 Build and install the test plugins as described.
-
-> Using this method produces executables called `snap` and `snapctl`. The `snap` executable is really `snapd`.
