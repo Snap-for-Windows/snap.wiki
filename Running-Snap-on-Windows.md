@@ -10,6 +10,8 @@
 1. `go get -d github.com/Snap-for-Windows/snap`
 1. `cd %GOPATH%\src\github.com\Snap-for-Windows\snap`
 1. `glide install`
+    - Installs specific versions of Snap's dependencies
+> Note: At the time of this writing, BYU's networks currently have issue contacting some of the repositories for Snap's dependencies. If Glide errors out, try passing your connection through a VPN outside of BYU's networks.
 1. `go install`
     - This will build the executable and place it inside Go's `\bin` folder.
 1. `cd \cmd\snapctl`
