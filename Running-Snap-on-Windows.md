@@ -27,7 +27,7 @@ After installing and configuring Go, if you wish to test your Go install's funct
 If you see `Hello, Go examples!`, your installation is working.
 
 ## Next Steps
-Run Snap as instructed [here](https://github.com/intelsdi-x/snap#running-snap) (under the "If you installed snap from binary" section) by running the following commands:
+Run Snap as instructed [here](https://github.com/intelsdi-x/snap#running-snap) by running the following commands:
 
 ```
 mkdir logs
