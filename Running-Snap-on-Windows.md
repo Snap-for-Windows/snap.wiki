@@ -19,7 +19,7 @@
 > Note: At the time of this writing, BYU's networks currently have issue contacting some of the repositories for Snap's dependencies. If Glide errors out, try passing your connection through a VPN outside of BYU's networks.
 
 ## Testing
-Upon completion of the above commands, if you desire to test that your Go install is fully functional, run the following commands:
+After installing and configuring Go, if you wish to test your Go install's functionality, run the following commands:
 
 1. `go get github.com/golang/example/hello`
 1. `hello`
