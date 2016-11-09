@@ -27,11 +27,14 @@ After installing and configuring Go, if you wish to test your Go install's funct
 If you see `Hello, Go examples!`, your installation is working.
 
 ## Next Steps
-Run Snap as instructed [here](https://github.com/intelsdi-x/snap#running-snap) by running the following commands:
-
+Run Snap as instructed [here](https://github.com/intelsdi-x/snap#running-snap) by running the following command in a PowerShell prompt:
 ```
-mkdir logs
-snap --plugin-trust 0 --log-level 1 -o logs
+snap -t 0 -l 1
+```
+
+In a new PowerShell prompt, run the following command to load a test plugin:
+```
+snapctl plugin load %GOPATH%\src\github.com\Snap-for-Windows\snap\plugin\snap-plugin-collector-psutil.exe
 ```
 
 Build and install the test plugins as described.
