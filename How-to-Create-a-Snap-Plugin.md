@@ -8,18 +8,18 @@ This document is meant to clarify and aggregate the steps outlined at [Plugin Au
 The type can be either collector, processor, or publisher.
 3. Set up the basic plugin file structure. Here is the example given in the PLUGIN_AUTHORING doc:
 
-snap-plugin-[type]-[name]
- |--[name]
-  |--[name].go  
-  |--[name]_test.go  
-  |--[name]_integration_test.go
- |--main.go
- |--main_test.go
+   snap-plugin-[type]-[name]  
+   ..|--[name]  
+   ....|--[name].go  
+   ....|--[name]_test.go  
+   ....|--[name]_integration_test.go  
+   ..|--main.go  
+   ..|--main_test.go  
 
 4. Add three mandatory dependencies to [name].go file:
-From PLUGIN_AUTHORING doc: "There are three mandatory packages that every plugin must use. Other than those three packages, you can use other packages as necessary. There is no danger of colliding dependencies as plugins are separated processes. The mandatory packages are:"
-github.com/intelsdi-x/snap/control/plugin  
-github.com/intelsdi-x/snap/control/plugin/cpolicy  
-github.com/intelsdi-x/snap/core/ctypes  
+From PLUGIN_AUTHORING doc: "There are three mandatory packages that every plugin must use. Other than those three packages, you can use other packages as necessary. There is no danger of colliding dependencies as plugins are separated processes. The mandatory packages are:"  
+     github.com/intelsdi-x/snap/control/plugin  
+     github.com/intelsdi-x/snap/control/plugin/cpolicy  
+     github.com/intelsdi-x/snap/core/ctypes  
 
 If you are working on a collector plugin:
