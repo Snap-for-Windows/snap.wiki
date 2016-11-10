@@ -11,7 +11,7 @@ Lastly, Go's compiler (which is fast, efficient, and capable of easy cross-compi
 Whatever text editor you use, be sure to find and install a [Go helper package](https://github.com/Snap-for-Windows/snap/wiki/Learning-Go#helper-packages).
 
 ## Helper Packages
-Vim has [fatih/vim-go](https://github.com/fatih/vim-go) and Atom has [go-plus](https://atom.io/packages/go-plus).
+Vim has [fatih/vim-go](https://github.com/fatih/vim-go), Atom has [go-plus](https://atom.io/packages/go-plus), and Visual Studio Code has [lukehoban/Go](https://marketplace.visualstudio.com/items?itemName=lukehoban.Go).
 
 These packages add proper syntax highlighting, autocompletion, and autoformatting.
 
