@@ -1,5 +1,5 @@
 ## Objective
-This document is meant to clarify and aggregate the steps outlined at [Plugin Authoring Guidelines](https://github.com/intelsdi-x/snap/blob/master/docs/PLUGIN_AUTHORING.md) and [Plugin Best Practices](https://github.com/intelsdi-x/snap/blob/master/docs/PLUGIN_BEST_PRACTICES.md). The document will change as our understanding of plugin-authoring and best practices grows.
+This document is meant to clarify and aggregate the steps outlined at [Plugin Authoring Guidelines](https://github.com/intelsdi-x/snap/blob/master/docs/PLUGIN_AUTHORING.md) and [Plugin Best Practices](https://github.com/intelsdi-x/snap/blob/master/docs/PLUGIN_BEST_PRACTICES.md) and how it relates specifically to authoring a plugin for Windows. The document will change as our understanding of plugin authoring and best practices grows.
 
 ## Steps
 1. Outline your plugin metrics  
