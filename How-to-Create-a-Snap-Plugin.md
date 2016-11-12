@@ -1,10 +1,10 @@
 ## Objective
 This document is meant to clarify and aggregate the steps outlined at [Plugin Authoring Guidelines](https://github.com/intelsdi-x/snap/blob/master/docs/PLUGIN_AUTHORING.md) and [Plugin Best Practices](https://github.com/intelsdi-x/snap/blob/master/docs/PLUGIN_BEST_PRACTICES.md) and how it relates specifically to authoring a plugin for Windows. The document will change as our understanding of plugin authoring and best practices grows.
 
-## Steps
+## Before You Start Coding
 1. Read through the recently updated Snap [PLUGIN_AUTHORING](https://github.com/intelsdi-x/snap/blob/master/docs/PLUGIN_AUTHORING.md) page. Don't worry if most of it doesn't make sense. This will just give you a general overview of things which will be covered further on.
 2. Read over the [Go By Example](https://gobyexample.com/) website through the Errors section to get a good understanding of concepts/syntax you'll see in the GO plugin code.
-3. Look at the code and read through the README document for this Snap [collector example](https://github.com/intelsdi-x/snap-plugin-lib-go/tree/master/examples/collector). This structure is what your plugin code should be based off of.
+3. Look at the code and read through the README document for this Snap [collector example](https://github.com/intelsdi-x/snap-plugin-lib-go/tree/master/examples/collector). This structure is what your plugin code should be generally based off of.
 4. Examine one or two of the other Linux Snap plugins to get an idea of how a plugin is structured and how they are set up (the psutil plugin is a good one to look at).
 5. Outline your plugin metrics. Metrics are very easy to add in once the basic plugin structure is set up. Feel free to start out with just a few important metrics.
 6. Create a repository for the plugin. The plugin name should follow the format: snap-plugin-[type]-[name]
@@ -21,6 +21,7 @@ snap-plugin-[type]-[name]
 ..|--main_test.go  
 ```
 
+## Coding Time
 7. Add three mandatory dependencies to import statement of the [name].go file:
 From PLUGIN_AUTHORING doc: "There are three mandatory packages that every plugin must use. Other than those three packages, you can use other packages as necessary. There is no danger of colliding dependencies as plugins are separated processes. The mandatory packages are:"  
      .....github.com/intelsdi-x/snap/control/plugin  
