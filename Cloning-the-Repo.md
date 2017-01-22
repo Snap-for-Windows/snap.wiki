@@ -4,4 +4,6 @@ Because of the way Go handles import paths, you can't simply clone this repo exp
 go get -d github.com/intelsdi-x/snap
 cd $GOPATH/src/github.com/intelsdi-x/snap
 git remote add fork https://github.com/Snap-for-Windows/snap.git
+git fetch fork
+git checkout -b fork fork/master
 ```
