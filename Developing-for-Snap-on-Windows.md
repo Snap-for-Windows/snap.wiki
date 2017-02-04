@@ -1,5 +1,5 @@
 ## Setup
-1. Using [MinGW](http://www.mingw.org/) as demonstrated in [this pull request](https://github.com/Snap-for-Windows/snap/pull/29), run `/scripts/build_all.sh`
+1. Using [MinGW-w64](https://mingw-w64.org/doku.php) as demonstrated in [this pull request](https://github.com/Snap-for-Windows/snap/pull/29), run `/scripts/build_all.sh`
 
 ## Alternative Manual Setup
 1. [Install Go](https://golang.org/doc/install) as documented on the official Go installation page
