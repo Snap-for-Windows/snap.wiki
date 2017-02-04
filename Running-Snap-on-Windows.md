@@ -1,7 +1,7 @@
 ## Setup
 1. Using [MinGW](http://www.mingw.org/) as demonstrated in [this pull request](https://github.com/Snap-for-Windows/snap/pull/29), run `/scripts/build_all.sh`
 
-## Manual Setup
+## Alternative Manual Setup
 1. [Install Go](https://golang.org/doc/install) as documented on the official Go installation page
 1. [Install git](https://git-scm.com/download/win)
 1. [Install Python 2.7](https://www.python.org/downloads/release/python-2712/)
